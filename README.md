@@ -4,13 +4,12 @@
 
 ## 🧑‍💻 Sobre mí
 
-Me llamo **Diego Ferreiro [SEGUNDO APELLIDO]** y estoy formándome como desarrollador. Me gusta crear cosas que funcionen y que además se vean bien: desde juegos sencillos en Java hasta maquetaciones web y tiendas online con TypeScript.
+Me llamo **Diego Ferreiro Couceiro** y estoy formándome como desarrollador. Me gusta crear cosas que funcionen y que además se vean bien: desde cosas en Java hasta maquetaciones web y tiendas online con TypeScript.
 
-- 🎓 Actualmente estudiando desarrollo de aplicaciones
+- 🎓 Actualmente estudiando desarrollo de aplicaciones web
 - 🌱 Aprendiendo: TypeScript, desarrollo web moderno y buenas prácticas con Git
-- 🎮 Me gustan los videojuegos y la tecnología
 - 📍 Galicia, España
-- 📫 Contacto: [TU-EMAIL]
+- 📫 Contacto: Diegofc2006@gmail.com
 
 ## 🛠️ Tecnologías
 
